@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-weather="default">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="bg-overlay"></div>
+
+  <div class="app-container">
+    <header class="app-header">
+      <h1 class="app-title">WEATHER NOW</h1>
+      <p class="app-subtitle">• REAL-TIME UPDATES •</p>
+    </header>
+
+    <main class="app-main">
+      <form id="weatherForm" class="search-form">
+        <input type="text" id="cityInput" placeholder="Search any city worldwide..." autocomplete="off" />
+        <button type="submit" id="checkDisplay">Search</button>
+      </form>
+
+      <div class="hero-info">
+        <p class="tagline">Quick & smooth weather at a glance.</p>
+      </div>
+
+      <div class="status-message" id="statusMessage"></div>
+
+      <section id="card" class="weather-card" role="region" aria-live="polite">
+        <div class="weather-top">
+          <div class="weather-main-info">
+            <h2 class="cityDisplay"></h2>
+            <p class="dateDisplay"></p>
+            <p class="descDisplay"></p>
+          </div>
+          <div class="temp-block">
+            <img id="weatherIcon" class="weather-icon" alt="" />
+            <p class="tempDisplay"></p>
+          </div>
+        </div>
+
+        <div class="weather-bottom">
+          <div class="stat">
+            <span class="label">Humidity</span>
+            <span class="value humidityDisplay"></span>
+          </div>
+          <div class="stat">
+            <span class="label">Feels like</span>
+            <span class="value feelsDisplay"></span>
+          </div>
+          <div class="stat">
+            <span class="label">Wind</span>
+            <span class="value windDisplay"></span>
+          </div>
+        </div>
+      </section>
+  </div>
+  </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
